@@ -1,3 +1,26 @@
+## [4.0.7](https://github.com/salesforcecli/plugin-limits/compare/4.0.6...4.0.7) (2026-12-13)
+
+### Bug Fixes
+
+- **deps:** bump @salesforce/core from 9.2.0 to 9.3.1 ([410088e](https://github.com/salesforcecli/plugin-limits/commit/410088eaf96a50a3aad4ffb4a3efeca1ce354879))
+- **deps:** bump @salesforce/core from 9.4.6 to 9.5.0 ([d29a8c0](https://github.com/salesforcecli/plugin-limits/commit/d29a8c010fe89a5a90be6ed4f88d6d038b622287))
+- **deps:** bump @salesforce/sf-plugins-core from 13.0.7 to 13.0.8 ([8ffeff4](https://github.com/salesforcecli/plugin-limits/commit/8ffeff46b9321f2d577ec08e53a2da314223038a))
+- **deps:** bump brace-expansion from 1.1.11 to 1.1.21 ([de0c2e4](https://github.com/salesforcecli/plugin-limits/commit/de0c2e402a7db9d471e9ef008d903047e5cc9937))
+- **deps:** bump cross-spawn from 7.0.6 to 7.1.2 ([6820165](https://github.com/salesforcecli/plugin-limits/commit/6820165e16edfb7f799f295779b5a6f49cac453e))
+- **deps:** bump fast-copy from 3.0.2 to 3.1.0 ([e3c5af3](https://github.com/salesforcecli/plugin-limits/commit/e3c5af396d6d75cc13fc100ca0b65dc413f366be))
+- **deps:** bump fast-uri from 3.1.5 to 3.1.8 ([9253510](https://github.com/salesforcecli/plugin-limits/commit/92535100fdc1830adab6ed6c1b4070bc97f1c52c))
+- **deps:** bump fast-uri from 3.1.8 to 3.1.9 ([1369684](https://github.com/salesforcecli/plugin-limits/commit/136968474b92351d48788bec84ef22b9fda5dedf))
+- **deps:** bump handlebars from 4.7.9 to 4.7.10 ([d8a50a1](https://github.com/salesforcecli/plugin-limits/commit/d8a50a1a6f8d7d3d2be90e168c3d07b71c5cd55b))
+- **deps:** bump js-yaml from 3.14.1 to 3.15.2 ([4544974](https://github.com/salesforcecli/plugin-limits/commit/4544974c4f4db075a397b2a7b88d7d87bf536d04))
+- **deps:** bump markdown-it from 14.3.1 to 14.3.3 ([8902e9a](https://github.com/salesforcecli/plugin-limits/commit/8902e9aa73cf5f6d1f4ecdec20794c8fd1ad4eb7))
+- **deps:** bump picomatch from 2.3.1 to 2.3.2 ([e3740ac](https://github.com/salesforcecli/plugin-limits/commit/e3740ac4a435fdc96128b69f7bff0edd448b201b))
+- **deps:** bump source-map-js from 1.2.1 to 1.2.2 ([246f4c0](https://github.com/salesforcecli/plugin-limits/commit/246f4c09e606d0fcebaa0519dce0f168fc91f070))
+- **deps:** bump undici from 8.10.0 to 8.11.2 ([7d805b1](https://github.com/salesforcecli/plugin-limits/commit/7d805b1c6e01b9a6844e1ce53df05b95f7db39c1))
+- **deps:** bump undici from 8.11.2 to 8.12.3 ([072c662](https://github.com/salesforcecli/plugin-limits/commit/072c66237891d607e41f346cffaac7468fe958b4))
+- **deps:** bump websocket-driver from 0.7.5 to 0.8.3 ([31203d0](https://github.com/salesforcecli/plugin-limits/commit/31203d044dc83d437051ee470648edb084d474f2))
+- **deps:** bump ws from 8.21.0 to 8.23.1 ([d7fc900](https://github.com/salesforcecli/plugin-limits/commit/d7fc900e59557823567801d0702df462e0d099b4))
+- **deps:** bump zod from 4.1.13 to 4.6.7 ([01d5ba4](https://github.com/salesforcecli/plugin-limits/commit/01d5ba4c6a049617dd49385387152d9f14ac3216))
+
 ## [4.0.6](https://github.com/salesforcecli/plugin-limits/compare/4.0.5...4.0.6) (2026-09-30)
 
 ### Bug Fixes
