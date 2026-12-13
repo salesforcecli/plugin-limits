@@ -1,3 +1,9 @@
+## [4.0.9](https://github.com/salesforcecli/plugin-limits/compare/4.0.8...4.0.9) (2026-12-13)
+
+### Bug Fixes
+
+- **deps:** bump @salesforce/sf-plugins-core from 13.0.9 to 13.0.14 ([5464259](https://github.com/salesforcecli/plugin-limits/commit/5464259ffceb4df4a8755a6ba6f15abda89a9dfa))
+
 ## [4.0.8](https://github.com/salesforcecli/plugin-limits/compare/4.0.7...4.0.8) (2026-12-13)
 
 ### Bug Fixes
