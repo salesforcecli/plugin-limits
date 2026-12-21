@@ -8,7 +8,7 @@
   "o11yUploadEndpoint": "https://794testsite.my.site.com/byolwr/webruntime/log/metrics",
   "dependencies": {
     "@salesforce/core": "^9.8.3",
-    "@salesforce/sf-plugins-core": "^13.0.14"
+    "@salesforce/sf-plugins-core": "^13.0.15"
   },
   "devDependencies": {
     "@oclif/core": "^5.1.18",
