@@ -1,3 +1,9 @@
+## [4.0.14](https://github.com/salesforcecli/plugin-limits/compare/4.0.13...4.0.14) (2027-01-01)
+
+### Bug Fixes
+
+- **deps:** bump @isaacs/nonrecursive-glob-match from 1.1.0 to 1.1.15 ([4ed4915](https://github.com/salesforcecli/plugin-limits/commit/4ed491535c75c61f0100d3b5bf294ade0a147cb3))
+
 ## [4.0.13](https://github.com/salesforcecli/plugin-limits/compare/4.0.12...4.0.13) (2026-12-22)
 
 ### Bug Fixes
