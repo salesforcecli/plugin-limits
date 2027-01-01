@@ -1,3 +1,9 @@
+## [4.0.15](https://github.com/salesforcecli/plugin-limits/compare/4.0.14...4.0.15) (2027-01-01)
+
+### Bug Fixes
+
+- **deps:** bump ws from 8.23.1 to 8.23.4 ([4493ce6](https://github.com/salesforcecli/plugin-limits/commit/4493ce6f006dedfff87ad56762d7ac243f50fa4b))
+
 ## [4.0.14](https://github.com/salesforcecli/plugin-limits/compare/4.0.13...4.0.14) (2027-01-01)
 
 ### Bug Fixes
